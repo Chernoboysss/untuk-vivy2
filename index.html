@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Senyum Lagi Dong! 😊</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Pacifico&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+</head>
+<body>
+    <audio id="bg-music" src="Memories (One Piece Lofi).mp3" loop></audio>
+
+    <div class="container">
+
+        <div class="scene active" id="scene-intro">
+            <div class="intro-bg-overlay"></div>
+            <div class="intro-content">
+                <p class="greeting">Vivyyy ☺️</p>
+                <h1 class="main-message">Masih BT ke padil yaa ?</h1>
+                <p class="sub-message">Jangan Bt terus dong 🥲</p>
+                <p class="invite-text">Aku ada kejutan kecil nih, klik tombol di bawah yaa...</p>
+                <button id="start-journey" class="action-button">
+                    <span class="heart-icon">❤️</span> Mulai Petualangan Senyum <span class="heart-icon">❤️</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="scene" id="scene-photobooth">
+            <div class="character-selection">
+                <div class="character-card" id="choose-nailong">
+                    <img src="nailong.png" alt="Nailong">
+                    <span>Nailong</span>
+                </div>
+                <div class="character-card" id="choose-minion">
+                    <img src="minion.png" alt="Minion">
+                    <span>Minion</span>
+                </div>
+                <div class="character-card" id="choose-hellokitty">
+                    <img src="hellokitty.png" alt="Hello Kitty">
+                    <span>Hello Kitty</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="scene result-scene" id="scene-result">
+            <div class="result-image-container">
+                <img src="" alt="Hasil Foto 1" class="result-image">
+                <img src="" alt="Hasil Foto 2" class="result-image">
+            </div>
+            <div class="result-message">
+                <h2>Yeay! Senyumnya Mana? 😊</h2>
+                <p style="color: black; font-weight: bold;">Semoga kamu suka yaa... Jangan BT lagi yaa hehe</p>
+                <button class="action-button retry-button">Pilih Lagi Dong?</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
